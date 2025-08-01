@@ -1,5 +1,5 @@
 {
-    "ip_memory": "127.0.0.1",
+    "ip_memory": "192.168.1.",
     "port_memory": 8002,
     "scheduler_algorithm": "FIFO",
     "ready_ingress_algorithm": "FIFO",
@@ -8,5 +8,5 @@
     "suspension_time": 3000,
     "log_level": "INFO",
     "port_kernel": 8001,
-    "ip_kernel": "127.0.0.1"
+    "ip_kernel": "192.168.1."
 }

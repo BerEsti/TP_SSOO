@@ -107,7 +107,7 @@ func LevantarIO(configCargadito config.IOConfig) {
 	mux.HandleFunc("/solicitud-io", RealizarIO)
 	puerto := config.IntToStringConPuntos(configCargadito.PortIo)
 
-	globalIO.IOLogger.Debug(fmt.Sprintf("IO escuchando solicitudes en %s", puerto))
+	globalIO.IOLogger.Info(fmt.Sprintf("IO escuchando solicitudes en %s", puerto))
 	err := http.ListenAndServe(puerto, mux)
 	if err != nil {
 		globalIO.IOLogger.Error(fmt.Sprintf("Error al levantar IO: %v", err))

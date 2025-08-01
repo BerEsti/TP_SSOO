@@ -23,8 +23,8 @@ func Conectarse_con_CPU(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	global.KernelLogger.Debug(fmt.Sprintf("se conecto una CPU"))
-	global.KernelLogger.Debug(fmt.Sprintf("identificador: %s", CPUnuevo.Identificador))
+	//global.KernelLogger.Debug(fmt.Sprintf("se conecto una CPU"))
+	global.KernelLogger.Info(fmt.Sprintf("Se conectó una CPU, identificador: %s", CPUnuevo.Identificador))
 	global.MutexCpuDisponible.Lock()
 	structs.CPUs_Conectados = append(structs.CPUs_Conectados, CPUnuevo)
 	global.MutexCpuDisponible.Unlock()

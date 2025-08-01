@@ -28,7 +28,7 @@ func HandlerRegistrarIO(w http.ResponseWriter, r *http.Request) {
 		ColaEsperaIO: []*structs.PCB{},
 	}
 	structs.IOsRegistrados[registro.Nombre] = append(structs.IOsRegistrados[registro.Nombre], &nuevoIO)
-	global.KernelLogger.Debug(fmt.Sprintf("se registro el io: %s en kernel", registro.Nombre))
+	global.KernelLogger.Info(fmt.Sprintf("Se registró el IO: %s en Kernel", registro.Nombre))
 }
 
 func HandlerFinalizarIO(w http.ResponseWriter, r *http.Request) {

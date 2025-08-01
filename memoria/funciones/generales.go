@@ -47,7 +47,7 @@ func LevantarServidorMemoria() {
 	mux.HandleFunc("/pagina", HandlerSolicitudPagina)
 
 	puerto := config.IntToStringConPuntos(global.MemoriaConfig.PortMemory)
-	global.MemoriaLogger.Debug(
+	global.MemoriaLogger.Info(
 		fmt.Sprintf("Servidor de Memoria iniciándose en %s", puerto),
 	)
 
@@ -73,7 +73,7 @@ func HandshakeKernel(w http.ResponseWriter, r *http.Request) {
 	global.IPkernel = handshake.IP
 	global.PuertoKernel = handshake.Puerto
 
-	global.MemoriaLogger.Debug(
+	global.MemoriaLogger.Info(
 		fmt.Sprintf("Handshake recibido: IP=%s, Puerto=%d", handshake.IP, handshake.Puerto),
 	)
 }
@@ -150,8 +150,8 @@ func HandshakeCpu(w http.ResponseWriter, r *http.Request) {
 			fmt.Sprintf("Error codificando datos para CPU: %s", err.Error()),
 		)
 	} else {
-		global.MemoriaLogger.Debug(
-			fmt.Sprintf("Handshake CPU completado: %+v", datos),
+		global.MemoriaLogger.Info(
+			fmt.Sprintf("Handshake CPU completado"),
 		)
 	}
 }

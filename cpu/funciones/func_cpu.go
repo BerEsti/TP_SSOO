@@ -39,7 +39,7 @@ func LevantarServidorCPU() {
 
 	puerto := config.IntToStringConPuntos(global.ConfigCargadito.PortCpu)
 
-	log.Printf("Servidor de Kernel escuchando en %s", puerto)
+	global.CpuLogger.Info(fmt.Sprintf("CPU escuchando solicitudes en %s", puerto))
 	err := http.ListenAndServe(puerto, mux)
 	if err != nil {
 		log.Fatalf("Error al levantar el servidor: %v", err)
