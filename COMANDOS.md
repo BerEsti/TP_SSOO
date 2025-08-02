@@ -75,10 +75,15 @@ go run io.go "DISCO" ./config/prueba6c.config.json
 go run io.go "DISCO" ./config/prueba6d.config.json
 
 EXTRAS -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 hexdump -C /home/utnso/swapfile.bin | less
+
 hexdump -C /home/utnso/dump_files/<PID>-<TIMESTAP>.dmp | less
 
 TOKENS -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Miri: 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
+
 Ber: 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
+
 Agus: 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
